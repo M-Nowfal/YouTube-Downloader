@@ -19,7 +19,7 @@ import yt_dlp
 from PIL import Image, ImageDraw, ImageOps
 from yt_dlp.utils import DownloadCancelled
 
-# ------------------------------------------------------------------ constants
+# --------------------------------------------------------------- constants
 APP_NAME = "YT Downloader"
 CONFIG_PATH = Path.home() / ".yt_downloader_config.json"
 DEFAULT_DIR = r"D:\YouTube-Downloader\downloads"
